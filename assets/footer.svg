@@ -1,19 +1,14 @@
-<svg width="1000" height="150" viewBox="0 0 1000 150" fill="none" xmlns="http://www.w3.org/2000/svg"
+<svg width="1000" height="150" viewBox="0 0 1000 150" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Глубокий изумрудный градиент фона -->
     <linearGradient id="bg-emerald" x1="0" y1="0" x2="1000" y2="150" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B2E1B" />
       <stop offset="50%" stop-color="#14532D" />
       <stop offset="100%" stop-color="#0F3D24" />
     </linearGradient>
-
-    <!-- Тёплое янтарное свечение -->
-    <radialGradient id="amber-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 75) scale(180 110)">
+    <radialGradient id="amber-glow" cx="860" cy="75" r="150" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.28" />
       <stop offset="100%" stop-color="#FDE68A" stop-opacity="0" />
     </radialGradient>
-
-    <!-- Тонкая янтарная рамка -->
     <linearGradient id="border-amber" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.25" />
       <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.65" />
@@ -21,12 +16,10 @@
     </linearGradient>
   </defs>
 
-  <!-- Основная карточка -->
   <rect x="1" y="1" width="998" height="148" rx="18" fill="url(#bg-emerald)" stroke="url(#border-amber)" stroke-width="1.5" />
   <rect x="1" y="1" width="998" height="148" rx="18" fill="url(#amber-glow)" />
 
-  <!-- Декоративная сетка-точки (отсылка к скетчбуку и дизайну) -->
-  <g fill="#FDE68A" fill-opacity="0.14">
+  <g fill="#FDE68A" fill-opacity="0.16">
     <circle cx="48" cy="36" r="2" />
     <circle cx="72" cy="36" r="2" />
     <circle cx="96" cy="36" r="2" />
@@ -35,26 +28,19 @@
     <circle cx="48" cy="84" r="2" />
   </g>
 
-  <!-- Текстовый блок -->
-  <text x="64" y="72" fill="#FEF3C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.3">
+  <text x="64" y="72" fill="#FEF3C7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.3">
     Заира Алискерова · Творческая лаборатория
   </text>
-  <text x="64" y="102" fill="#A7F3D0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" letter-spacing="0.2">
+  <text x="64" y="102" fill="#A7F3D0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" letter-spacing="0.2">
     UI/UX-дизайн · 3D &amp; Иллюстрация · Creative Frontend  —  za1ra-kesi.github.io
   </text>
 
-  <!-- Стилизованный минималистичный силуэт лампы справа -->
   <g transform="translate(835, 22)">
-    <!-- Мягкий ореол -->
     <circle cx="45" cy="48" r="36" fill="#FDE68A" fill-opacity="0.12" />
-    <!-- Абажур -->
     <path d="M22 52 L32 24 H58 L68 52 Z" fill="#1E7E46" stroke="#FDE68A" stroke-width="1.8" stroke-linejoin="round" />
-    <!-- Тёплый свет из-под абажура -->
     <path d="M25 52 L16 84 H74 L65 52 Z" fill="#FDE68A" fill-opacity="0.18" />
-    <!-- Цепочка выключателя -->
     <line x1="57" y1="52" x2="57" y2="70" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round" />
     <circle cx="57" cy="73" r="2.8" fill="#F59E0B" />
-    <!-- Ножка и основание -->
     <line x1="45" y1="52" x2="45" y2="96" stroke="#D97706" stroke-width="3" stroke-linecap="round" />
     <rect x="30" y="96" width="30" height="6" rx="3" fill="#3D2413" stroke="#F59E0B" stroke-width="1.2" />
   </g>
