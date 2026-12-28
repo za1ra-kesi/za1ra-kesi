@@ -59,20 +59,38 @@
 
 ### Как рождается проект
 
-```text
-01. Замечаю  ──▶  02. Рисую  ──▶  03. Собираю  ──▶  04. Оживляю
-  идея и            скетч и         сетка и           чистый код
-  сценарий          3D-форма        дизайн-система    и микровзаимодействия
-```
+<div align="center">
+  <img src="./assets/process.svg" alt="Этапы работы: Замечаю, Рисую, Собираю, Оживляю" width="100%">
+</div>
+
+<br>
 
 <details>
   <summary>🛠 <b>Инструменты, с которыми я работаю</b></summary>
   <br>
-  <ul>
-    <li><b>Проектирование:</b> Figma, дизайн-системы, компонентный подход, адаптивные сетки, интерактивные прототипы.</li>
-    <li><b>Графика и 3D:</b> Blender (моделинг, шейдинг, постановка света), растровый и векторный скетчинг.</li>
-    <li><b>Разработка:</b> HTML5, CSS3, TypeScript, React, Vite, Git и GitHub Actions.</li>
-  </ul>
+
+  **Дизайн и прототипирование**
+  <p>
+    <img src="https://shields.io" alt="Figma">
+    <img src="https://shields.io" alt="Design Systems">
+    <img src="https://shields.io" alt="UI/UX">
+  </p>
+
+  **3D и цифровая иллюстрация**
+  <p>
+    <img src="https://shields.io" alt="Blender">
+    <img src="https://shields.io" alt="Digital Sketching">
+    <img src="https://shields.io" alt="Lighting">
+  </p>
+
+  **Creative Frontend**
+  <p>
+    <img src="https://shields.io" alt="React">
+    <img src="https://shields.io" alt="TypeScript">
+    <img src="https://shields.io" alt="Vite">
+    <img src="https://shields.io" alt="HTML5 & CSS3">
+    <img src="https://shields.io" alt="GitHub Actions">
+  </p>
 </details>
 
 ---
