@@ -45,4 +45,6 @@
 
 </details>
 
+<!-- Контакты: замените заполнители в href целиком, вместе с фигурными скобками. {{EMAIL}} — полный адрес почты, {{TELEGRAM_USERNAME}} — имя пользователя Telegram без @. Оставьте mailto: и https://t.me/ без изменений. --> <p align="center"> <a href="mailto:{{EMAIL}}"><img src="./assets/email.webp" width="198" alt="E-mail ↗"></a> <a href="https://t.me/{{TELEGRAM_USERNAME}}"><img src="./assets/telegram.webp" width="198" alt="Telegram ↗"></a> </p>
+
 <p align="center"> <picture> <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/footer.webp"> <img src="./assets/footer-still.webp" width="100%" loading="lazy" alt="До встречи в мастерской! Заира. Золотая искра выводит подпись и летит к мотыльку на обложке закрытого скетчбука."> </picture> </p>
