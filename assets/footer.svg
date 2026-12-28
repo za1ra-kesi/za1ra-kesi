@@ -1,47 +1,61 @@
-<svg width="1000" height="150" viewBox="0 0 1000 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="146" viewBox="0 0 1000 146" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg-emerald" x1="0" y1="0" x2="1000" y2="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B2E1B" />
-      <stop offset="50%" stop-color="#14532D" />
-      <stop offset="100%" stop-color="#0F3D24" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2918"/>
+      <stop offset="50%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#0D361F"/>
     </linearGradient>
-    <radialGradient id="amber-glow" cx="860" cy="75" r="150" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0" />
+    <radialGradient id="glow" cx="855" cy="72" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="border-amber" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.25" />
-    </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="998" height="148" rx="18" fill="url(#bg-emerald)" stroke="url(#border-amber)" stroke-width="1.5" />
-  <rect x="1" y="1" width="998" height="148" rx="18" fill="url(#amber-glow)" />
+  <rect x="1" y="1" width="998" height="144" rx="18" fill="url(#bg)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
 
-  <g fill="#FDE68A" fill-opacity="0.16">
-    <circle cx="48" cy="36" r="2" />
-    <circle cx="72" cy="36" r="2" />
-    <circle cx="96" cy="36" r="2" />
-    <circle cx="48" cy="60" r="2" />
-    <circle cx="72" cy="60" r="2" />
-    <circle cx="48" cy="84" r="2" />
+  <!-- Пульсирующий тёплый ореол лампы -->
+  <rect x="1" y="1" width="998" height="144" rx="18" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Мерцающие золотые искры -->
+  <circle cx="760" cy="38" r="2.2" fill="#FDE68A">
+    <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="945" cy="44" r="1.8" fill="#FDE68A">
+    <animate attributeName="opacity" values="0.7;0.15;0.7" dur="3.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="795" cy="108" r="2" fill="#F59E0B">
+    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Сетка скетчбука слева -->
+  <g fill="#FDE68A" fill-opacity="0.2">
+    <circle cx="44" cy="36" r="2"/><circle cx="64" cy="36" r="2"/><circle cx="84" cy="36" r="2"/>
+    <circle cx="44" cy="56" r="2"/><circle cx="64" cy="56" r="2"/><circle cx="44" cy="76" r="2"/>
   </g>
 
-  <text x="64" y="72" fill="#FEF3C7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.3">
-    Заира Алискерова · Творческая лаборатория
-  </text>
-  <text x="64" y="102" fill="#A7F3D0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" letter-spacing="0.2">
-    UI/UX-дизайн · 3D &amp; Иллюстрация · Creative Frontend  —  za1ra-kesi.github.io
-  </text>
+  <!-- Текстовый блок -->
+  <text x="64" y="68" fill="#FEF3C7" font-family="sans-serif" font-size="22" font-weight="bold">Заира Алискерова · Творческая лаборатория</text>
+  <text x="64" y="98" fill="#A7F3D0" font-family="sans-serif" font-size="14.5">UI/UX-дизайн · 3D &amp; Иллюстрация · Creative Frontend  —  za1ra-kesi.github.io</text>
 
-  <g transform="translate(835, 22)">
-    <circle cx="45" cy="48" r="36" fill="#FDE68A" fill-opacity="0.12" />
-    <path d="M22 52 L32 24 H58 L68 52 Z" fill="#1E7E46" stroke="#FDE68A" stroke-width="1.8" stroke-linejoin="round" />
-    <path d="M25 52 L16 84 H74 L65 52 Z" fill="#FDE68A" fill-opacity="0.18" />
-    <line x1="57" y1="52" x2="57" y2="70" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round" />
-    <circle cx="57" cy="73" r="2.8" fill="#F59E0B" />
-    <line x1="45" y1="52" x2="45" y2="96" stroke="#D97706" stroke-width="3" stroke-linecap="round" />
-    <rect x="30" y="96" width="30" height="6" rx="3" fill="#3D2413" stroke="#F59E0B" stroke-width="1.2" />
+  <!-- Живая лампа справа -->
+  <g transform="translate(835, 20)">
+    <!-- Конус света под абажуром с мягким дыханием -->
+    <path d="M25 52 L14 86 H76 L65 52 Z" fill="#FDE68A">
+      <animate attributeName="opacity" values="0.14;0.28;0.14" dur="4.2s" repeatCount="indefinite"/>
+    </path>
+    <!-- Абажур -->
+    <path d="M22 52 L32 24 H58 L68 52 Z" fill="#1E7E46" stroke="#FDE68A" stroke-width="1.8"/>
+    <!-- Покачивающаяся цепочка выключателя -->
+    <g>
+      <line x1="57" y1="52" x2="57" y2="71" stroke="#FDE68A" stroke-width="1.5"/>
+      <circle cx="57" cy="74" r="2.8" fill="#F59E0B"/>
+      <animateTransform attributeName="transform" type="rotate" values="-3 57 52; 3 57 52; -3 57 52" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <!-- Ножка и ореховое основание -->
+    <line x1="45" y1="52" x2="45" y2="96" stroke="#D97706" stroke-width="3"/>
+    <rect x="30" y="96" width="30" height="6" rx="3" fill="#3D2413" stroke="#F59E0B" stroke-width="1.2"/>
   </g>
 </svg>
