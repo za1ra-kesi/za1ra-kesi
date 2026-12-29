@@ -15,17 +15,17 @@
   </blockquote>
 
   <a href="https://za1ra-kesi.github.io">
-    <img src="https://img.shields.io/badge/Портфолио_и_проекты-za1ra--kesi.github.io-14532D?style=for-the-badge&labelColor=3D2413" alt="Портфолио Заиры Алискеровой">
+    <img src="https://img.shields.io/badge/Открыть_портфолио_→-za1ra--kesi.github.io-14532D?style=for-the-badge&labelColor=3D2413" alt="Портфолио Заиры Алискеровой">
   </a>
 
   <br><br>
 
   <details>
-    <summary>💡 <b>Переключить свет в мастерской</b> (посмотреть дневную и ночную версии)</summary>
+    <summary>💡 <b>Посмотреть мастерскую при дневном и вечернем свете</b></summary>
     <br>
     <img src="./assets/light-study.webp" alt="Сравнение дневного и ночного освещения лампы" width="88%">
     <br>
-    <sub><em>Обложка профиля автоматически зажигает лампу, когда вы включаете тёмную тему в настройках GitHub.</em></sub>
+    <sub><em>Обложка профиля автоматически зажигает лампу, когда вы включаете тёмную тему в настройках GitHub или на устройстве.</em></sub>
   </details>
 
 </div>
@@ -43,7 +43,7 @@
 ### Один стол — четыре направления
 
 <div align="center">
-  <img src="./assets/sketches.webp" alt="Четыре миниатюры направлений" width="90%">
+  <img src="./assets/sketches.webp" alt="Четыре миниатюры направлений" width="92%">
 </div>
 
 <br>
@@ -71,25 +71,25 @@
 
   **Дизайн и прототипирование**
   <p>
-    <img src="https://shields.io" alt="Figma">
-    <img src="https://shields.io" alt="Design Systems">
-    <img src="https://shields.io" alt="UI/UX">
+    <img src="https://img.shields.io/badge/Figma-14532D?style=for-the-badge&logo=figma&logoColor=FDE68A" alt="Figma">
+    <img src="https://img.shields.io/badge/Design_Systems-3D2413?style=for-the-badge&logoColor=FDE68A" alt="Design Systems">
+    <img src="https://img.shields.io/badge/UI%2FUX-14532D?style=for-the-badge&logoColor=FDE68A" alt="UI/UX">
   </p>
 
   **3D и цифровая иллюстрация**
   <p>
-    <img src="https://shields.io" alt="Blender">
-    <img src="https://shields.io" alt="Digital Sketching">
-    <img src="https://shields.io" alt="Lighting">
+    <img src="https://img.shields.io/badge/Blender-3D2413?style=for-the-badge&logo=blender&logoColor=FDE68A" alt="Blender">
+    <img src="https://img.shields.io/badge/Digital_Sketching-14532D?style=for-the-badge&logoColor=FDE68A" alt="Digital Sketching">
+    <img src="https://img.shields.io/badge/3D_Lighting-3D2413?style=for-the-badge&logoColor=FDE68A" alt="Lighting">
   </p>
 
   **Creative Frontend**
   <p>
-    <img src="https://shields.io" alt="React">
-    <img src="https://shields.io" alt="TypeScript">
-    <img src="https://shields.io" alt="Vite">
-    <img src="https://shields.io" alt="HTML5 & CSS3">
-    <img src="https://shields.io" alt="GitHub Actions">
+    <img src="https://img.shields.io/badge/React-14532D?style=for-the-badge&logo=react&logoColor=FDE68A" alt="React">
+    <img src="https://img.shields.io/badge/TypeScript-3D2413?style=for-the-badge&logo=typescript&logoColor=FDE68A" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Vite-14532D?style=for-the-badge&logo=vite&logoColor=FDE68A" alt="Vite">
+    <img src="https://img.shields.io/badge/HTML5_%26_CSS3-3D2413?style=for-the-badge&logo=html5&logoColor=FDE68A" alt="HTML5 & CSS3">
+    <img src="https://img.shields.io/badge/GitHub_Actions-14532D?style=for-the-badge&logo=githubactions&logoColor=FDE68A" alt="GitHub Actions">
   </p>
 </details>
 
