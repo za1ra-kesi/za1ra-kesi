@@ -1,0 +1,52 @@
+<svg width="1000" height="330" viewBox="0 0 1000 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="emerald-card" x1="0" y1="0" x2="490" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="100%" stop-color="#0A2918"/>
+    </linearGradient>
+    <linearGradient id="walnut-card" x1="0" y1="0" x2="490" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3D2413"/>
+      <stop offset="100%" stop-color="#221208"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Карточка 01 (верх слева — изумрудная) -->
+  <rect x="2" y="2" width="488" height="154" rx="16" fill="url(#emerald-card)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="24" y="22" width="42" height="24" rx="6" fill="#0A2918" stroke="#FDE68A" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="45" y="38" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="12" font-weight="bold">01</text>
+  <rect x="276" y="22" width="192" height="24" rx="12" fill="#FDE68A" fill-opacity="0.14"/>
+  <text x="372" y="38" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="11.5" font-weight="bold">E-Commerce Card Studio</text>
+  <text x="24" y="76" fill="#FEF3C7" font-family="sans-serif" font-size="19" font-weight="bold">UI / UX &amp; Системы</text>
+  <text x="24" y="104" fill="#A7F3D0" font-family="sans-serif" font-size="13.5">Продуманные сценарии, модульные сетки,</text>
+  <text x="24" y="124" fill="#A7F3D0" font-family="sans-serif" font-size="13.5">аккуратная типографика и внимание к деталям.</text>
+
+  <!-- Карточка 02 (верх справа — ореховая) -->
+  <rect x="510" y="2" width="488" height="154" rx="16" fill="url(#walnut-card)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="532" y="22" width="42" height="24" rx="6" fill="#221208" stroke="#FDE68A" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="553" y="38" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="12" font-weight="bold">02</text>
+  <rect x="832" y="22" width="144" height="24" rx="12" fill="#FDE68A" fill-opacity="0.14"/>
+  <text x="904" y="38" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="11.5" font-weight="bold">3D Artist Room</text>
+  <text x="532" y="76" fill="#FEF3C7" font-family="sans-serif" font-size="19" font-weight="bold">3D-среда и свет</text>
+  <text x="532" y="104" fill="#FCD34D" font-family="sans-serif" font-size="13.5">Предметное моделирование, работа с материалами,</text>
+  <text x="532" y="124" fill="#FCD34D" font-family="sans-serif" font-size="13.5">атмосферой и тёплым студийным освещением.</text>
+
+  <!-- Карточка 03 (низ слева — ореховая) -->
+  <rect x="2" y="174" width="488" height="154" rx="16" fill="url(#walnut-card)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="24" y="194" width="42" height="24" rx="6" fill="#221208" stroke="#FDE68A" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="45" y="210" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="12" font-weight="bold">03</text>
+  <rect x="306" y="194" width="162" height="24" rx="12" fill="#FDE68A" fill-opacity="0.14"/>
+  <text x="387" y="210" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="11.5" font-weight="bold">Digital Sketchbook</text>
+  <text x="24" y="248" fill="#FEF3C7" font-family="sans-serif" font-size="19" font-weight="bold">Цифровая иллюстрация</text>
+  <text x="24" y="276" fill="#FCD34D" font-family="sans-serif" font-size="13.5">Скетчи, авторские образы и визуальные метафоры,</text>
+  <text x="24" y="296" fill="#FCD34D" font-family="sans-serif" font-size="13.5">которые делают цифровой интерфейс живым.</text>
+
+  <!-- Карточка 04 (низ справа — изумрудная) -->
+  <rect x="510" y="174" width="488" height="154" rx="16" fill="url(#emerald-card)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="532" y="194" width="42" height="24" rx="6" fill="#0A2918" stroke="#FDE68A" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="553" y="210" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="12" font-weight="bold">04</text>
+  <rect x="802" y="194" width="174" height="24" rx="12" fill="#FDE68A" fill-opacity="0.14"/>
+  <text x="889" y="210" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="11.5" font-weight="bold">Mood &amp; Color Journal</text>
+  <text x="532" y="248" fill="#FEF3C7" font-family="sans-serif" font-size="19" font-weight="bold">Creative Frontend</text>
+  <text x="532" y="276" fill="#A7F3D0" font-family="sans-serif" font-size="13.5">Перенос макетов в чистый, отзывчивый код</text>
+  <text x="532" y="296" fill="#A7F3D0" font-family="sans-serif" font-size="13.5">без потери авторского замысла и плавности.</text>
+</svg>
