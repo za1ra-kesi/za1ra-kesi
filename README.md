@@ -14,11 +14,19 @@
     <em>«Дизайн — это способ замечать. Код — способ дать замеченному жизнь.<br>Цепочке на лампе не нужна надпись „Потяни“, если форма говорит сама за себя.»</em>
   </blockquote>
 
-  <a href="https://za1ra-kesi.github.io">
-    <img src="https://img.shields.io/badge/Открыть_портфолио_→-za1ra--kesi.github.io-14532D?style=for-the-badge&labelColor=3D2413" alt="Портфолио Заиры Алискеровой">
-  </a>
-
-  <br><br>
+  <p>
+    <a href="https://za1ra-kesi.github.io">
+      <img src="https://img.shields.io/badge/Портфолио_→-za1ra--kesi.github.io-14532D?style=for-the-badge&labelColor=3D2413" alt="Портфолио Заиры Алискеровой">
+    </a>
+    &nbsp;
+    <a href="https://t.me/YOUR_TELEGRAM_USERNAME">
+      <img src="https://img.shields.io/badge/Telegram-Написать-3D2413?style=for-the-badge&logo=telegram&logoColor=FDE68A&labelColor=14532D" alt="Telegram">
+    </a>
+    &nbsp;
+    <a href="mailto:YOUR_EMAIL@example.com">
+      <img src="https://img.shields.io/badge/Email-Связаться-3D2413?style=for-the-badge&logo=gmail&logoColor=FDE68A&labelColor=14532D" alt="Email">
+    </a>
+  </p>
 
   <details>
     <summary>💡 <b>Посмотреть мастерскую при дневном и вечернем свете</b></summary>
@@ -44,16 +52,9 @@
 
 <div align="center">
   <img src="./assets/sketches.webp" alt="Четыре миниатюры направлений" width="92%">
+  <br><br>
+  <img src="./assets/directions.svg" alt="Четыре направления: UI/UX, 3D, Иллюстрация, Creative Frontend" width="100%">
 </div>
-
-<br>
-
-| № | Направление | О чём это | Проект в портфолио |
-| :--- | :--- | :--- | :--- |
-| **01** | **UI / UX &amp; Системы** | Продуманные сценарии, модульные сетки, аккуратная типографика и внимание к мелочам. | *E-Commerce Card Studio* |
-| **02** | **3D-среда и свет** | Предметное моделирование, работа с материалами, атмосферой и тёплым освещением. | *3D Artist Room* |
-| **03** | **Цифровая иллюстрация** | Скетчи, авторские образы и визуальные метафоры, которые делают интерфейс живым. | *Digital Sketchbook* |
-| **04** | **Creative Frontend** | Перенос макетов в чистый, отзывчивый код без потери замысла и плавности. | *Mood &amp; Color Journal* |
 
 ---
 
